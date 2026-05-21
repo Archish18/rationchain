@@ -1,0 +1,13 @@
+{
+  "name": "ration-dapp",
+  "version": "1.0.0",
+  "scripts": {
+    "chain": "npx hardhat node",
+    "deploy": "npx hardhat run scripts/deploy.js --network localhost",
+    "test": "npx hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.19.0"
+  }
+}
