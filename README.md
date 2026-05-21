@@ -18,7 +18,5 @@ The part I'm most proud of: duplicate registrations are blocked on-chain via isA
 
 This started as a college project but honestly made me think a lot about where blockchain actually solves a real problem vs. where it's just buzzword tech. PDS feels like a genuine fit.
 
-Code is live on GitHub 👇
-[your GitHub link]
 
 #Blockchain #Solidity #Web3 #Ethereum #React #OpenSource #BuildInPublic
